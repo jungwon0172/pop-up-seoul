@@ -14,4 +14,4 @@
 
 ## 데이터 구조
 각 일정은 이름, 카테고리(전시/팝업), 서울 자치구, 기간, 장소, 무료 여부, 출처 링크를 포함합니다.
-구조화 데이터는 각 페이지의 JSON-LD(schema.org Event)로 제공됩니다.
+구조화 데이터는 각 페이지의 JSON-LD(schema.org Event/BreadcrumbList/FAQPage)로 제공됩니다.
