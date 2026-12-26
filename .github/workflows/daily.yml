@@ -1,0 +1,27 @@
+name: 매일 일정 갱신
+on:
+  schedule:
+    - cron: '10 15 * * *'   # 서울 시각 0시 10분
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: 서울시 문화행사 받기 (인증키가 있을 때만)
+        env:
+          SEOUL_API_KEY: ${{ secrets.SEOUL_API_KEY }}
+        run: python build/fetch_seoul.py || echo "::warning::서울시 자료를 받지 못해 어제 자료를 씁니다"
+      - run: python build/build.py
+      - run: python build/check.py
+      - name: 바뀐 것이 있으면 올리기
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "매일 일정 갱신" && git push)

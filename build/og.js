@@ -1,0 +1,15 @@
+/* 공유 이미지와 아이콘: node build/og.js [all]. build.py 다음에 실행. 기본은 없는 것만 만든다. playwright 필요 */
+const fs = require('fs'), path = require('path'), { chromium } = require('playwright');
+const root = path.dirname(__dirname), out = root + '/assets/og', all = process.argv[2] === 'all';
+const q = JSON.parse(fs.readFileSync(__dirname + '/og.json', 'utf8')).filter(x => all || !fs.existsSync(`${out}/${x.id}.jpg`));
+const b64 = f => fs.readFileSync(root + '/assets/fonts/' + f).toString('base64'), esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
+const css = fs.readFileSync(__dirname + '/static/style.css', 'utf8').replace(/@font-face\{[^}]*\}/g, '') + ['pre-400,Pre,400', 'pre-700,Pre,700', 'gowun-700,Gowun,700'].map(s => { const [f, n, w] = s.split(','); return `@font-face{font-family:${n};font-weight:${w};src:url(data:font/woff2;base64,${b64(f + '.woff2')})}`; }).join('') +
+  `body{width:1200px;height:630px;padding:0!important;overflow:hidden}.o{display:grid;grid-template-columns:470px 730px;height:630px}.o .pic{height:630px;border-radius:0}.o .pic svg{width:330px!important;height:330px!important;left:70px!important;top:150px!important;opacity:1!important}.o .t{padding:70px 64px;display:flex;flex-direction:column;border-left:5px dashed var(--ln)}.o h1{font-size:62px;margin:18px 0}.o p{font-size:30px;color:var(--dim);margin:0}.o .k{color:var(--am);font-weight:700}.o .l{margin-top:auto;font:700 34px Gowun}`;
+(async () => {
+  fs.mkdirSync(out, { recursive: true }); const b = await chromium.launch(), sprite = fs.readFileSync(root + '/assets/art.svg', 'utf8').replace('<svg ', '<svg style="display:none" '); let n = 0; const L = q.slice();
+  await Promise.all([0, 1, 2, 3].map(async () => { const p = await b.newPage({ viewport: { width: 1200, height: 630 } }); await p.setContent(`<style>${css}</style>${sprite}<div id="z"></div>`);
+    for (let x; (x = L.shift());) { await p.evaluate(async h => { document.getElementById('z').innerHTML = h; await document.fonts.ready; }, `<div class="o ${x.c}"><span class="pic ${x.c} b${x.b}"><svg><use href="#${x.a}"/></svg></span><div class="t"><p class="k">${esc(x.cat)}</p><h1 style="${x.t.length > 22 ? 'font-size:50px' : ''}">${esc(x.t)}</h1><p>${esc(x.sub)}</p><div class="l">오프닝, 서울</div></div></div>`); await p.screenshot({ path: `${out}/${x.id}.jpg`, type: 'jpeg', quality: 80 }); n++; } }));
+  const ic = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#14151b"/><path d="M12 19h40v9a4.5 4.5 0 0 0 0 9v9H12v-9a4.5 4.5 0 0 0 0-9z" fill="#ffb627"/><path d="M39 22v21" stroke="#14151b" stroke-width="2.4" stroke-dasharray="3 3"/><circle cx="26" cy="32.500" r="6" fill="#14151b"/></svg>`;
+  if (all || !fs.existsSync(root + '/favicon.svg')) { fs.writeFileSync(root + '/favicon.svg', ic); for (const s of [32, 180, 192, 512]) { const p = await b.newPage({ viewport: { width: s, height: s } }); await p.setContent(`<style>body{margin:0}svg{display:block;width:${s}px;height:${s}px}</style>${ic}`); await p.screenshot({ path: `${root}/assets/icon-${s}.png` }); await p.close(); } }
+  await b.close(); console.log('공유 이미지', n);
+})();
