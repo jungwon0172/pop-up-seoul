@@ -15,7 +15,6 @@
 - [소개와 확인 원칙](https://pop-up-seoul.vercel.app/about.html)
 
 ## 지금 볼 수 있는 일정
-- [신세계 강남점 푸빌라 체험 공간](https://pop-up-seoul.vercel.app/e/shinsegae-gangnam-poovilla.html): 팝업, 신세계백화점 강남점, 12월 1일(화) ~ 12월 27일(일), 참여권은 신세계 앱에서 받기
 - [신세계 강남점 홀리데이 마켓](https://pop-up-seoul.vercel.app/e/shinsegae-gangnam-holiday-market.html): 축제, 신세계백화점 강남점, 10월 30일(금) ~ 12월 28일(월), 구경 무료, 상품 유료
 - [UGG 성수 팝업](https://pop-up-seoul.vercel.app/e/ugg-seongsu.html): 팝업, 연무장7길 16, 11월 5일(목) ~ 12월 30일(수), 무료 입장
 - [듀오링고 듀오마트](https://pop-up-seoul.vercel.app/e/duolingo-duomart.html): 팝업, 롯데월드몰, 12월 21일(월) ~ 12월 30일(수), 입장료 안내 없음
