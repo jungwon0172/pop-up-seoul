@@ -15,7 +15,6 @@
 - [소개와 확인 원칙](https://pop-up-seoul.vercel.app/about.html)
 
 ## 지금 볼 수 있는 일정
-- [신세계 강남점 홀리데이 마켓](https://pop-up-seoul.vercel.app/e/shinsegae-gangnam-holiday-market.html): 축제, 신세계백화점 강남점, 10월 30일(금) ~ 12월 28일(월), 구경 무료, 상품 유료
 - [UGG 성수 팝업](https://pop-up-seoul.vercel.app/e/ugg-seongsu.html): 팝업, 연무장7길 16, 11월 5일(목) ~ 12월 30일(수), 무료 입장
 - [듀오링고 듀오마트](https://pop-up-seoul.vercel.app/e/duolingo-duomart.html): 팝업, 롯데월드몰, 12월 21일(월) ~ 12월 30일(수), 입장료 안내 없음
 - [베리시 X 헬로키티 팝업](https://pop-up-seoul.vercel.app/e/verish-hello-kitty.html): 팝업, 베리시 성수 플래그십 스토어 서연무장, 12월 1일(화) ~ 12월 31일(목), 입장료 안내 없음
@@ -40,6 +39,7 @@
 - [짱구는 못말려 시공간 대모험](https://pop-up-seoul.vercel.app/e/shinchan-adventure.html): 전시, 성수 짱구 전시장, 10월 17일(토) ~ 1월 24일(일), 13세 이상 23,000원, 12세 이하 20,000원
 - [2026 기억 저장소 - SEED VAULT 26](https://pop-up-seoul.vercel.app/e/seed-vault-26.html): 팝업, T 팩토리 성수, 11월 21일(토) ~ 1월 24일(일), 요금 안내 없음
 - [천년의 봉인을 열다: 돈황 불교 사경](https://pop-up-seoul.vercel.app/e/dunhuang-sutra.html): 전시, 국립중앙박물관, 10월 23일(금) ~ 1월 24일(일), 무료(상설전시관 3층 안내 기준)
+- [슈가슈가룬 팝업](https://pop-up-seoul.vercel.app/e/sugar-sugar-rune.html): 팝업, AK플라자 홍대, 12월 29일(화) ~ 1월 26일(화), 입장료 안내 없음
 - [코리아나 화장박물관 《三國三美》](https://pop-up-seoul.vercel.app/e/coreana-cosmetics-museum.html): 전시, 코리아나 화장박물관 6층 기획전시실, 9월 10일(목) ~ 1월 29일(금), 무료
 - [서울빛초롱축제](https://pop-up-seoul.vercel.app/e/seoul-lantern-festival.html): 축제, 청계천 일대(청계광장~삼일교), 12월 11일(금) ~ 1월 31일(일), 무료
 - [신세계스퀘어 크리스마스 영상](https://pop-up-seoul.vercel.app/e/shinsegae-square-christmas.html): 축제, 신세계백화점 본점, 11월 6일(금) ~ 1월 31일(일), 무료
@@ -76,7 +76,6 @@
 - [나무의 비밀](https://pop-up-seoul.vercel.app/e/secret-of-wood.html): 전시, 서울공예박물관, 11월 3일(화) ~ 9월 19일(일), 무료
 - [현대 압구정본점 13m 크리스마스트리](https://pop-up-seoul.vercel.app/e/hyundai-apgujeong-tree.html): 축제, 현대백화점 압구정본점 앞 광장, 11월 1일부터, 철거일 안내 없음, 무료
 - [현대 무역센터점 트리·고양이 조형물](https://pop-up-seoul.vercel.app/e/hyundai-tradecenter-tree.html): 축제, 현대백화점 무역센터점, 10월 말부터, 철거일 안내 없음, 요금 안내 없음(광장)
-- [슈가슈가룬 팝업](https://pop-up-seoul.vercel.app/e/sugar-sugar-rune.html): 팝업, AK플라자 홍대, 12월 29일(화) ~ 1월 26일(화), 입장료 안내 없음
 - [보티첼리, 르네상스의 서막을 열다](https://pop-up-seoul.vercel.app/e/botticelli-uffizi.html): 전시, 예술의전당 한가람미술관, 1월 22일(금) ~ 5월 30일(일), 성인 25,000원, 청소년 20,000원, 어린이 16,000원, 65세 이상 13,000원
 
 ## 가이드
