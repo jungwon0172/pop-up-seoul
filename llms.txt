@@ -15,8 +15,6 @@
 - [소개와 확인 원칙](https://pop-up-seoul.vercel.app/about.html)
 
 ## 지금 볼 수 있는 일정
-- [UGG 성수 팝업](https://pop-up-seoul.vercel.app/e/ugg-seongsu.html): 팝업, 연무장7길 16, 11월 5일(목) ~ 12월 30일(수), 무료 입장
-- [듀오링고 듀오마트](https://pop-up-seoul.vercel.app/e/duolingo-duomart.html): 팝업, 롯데월드몰, 12월 21일(월) ~ 12월 30일(수), 입장료 안내 없음
 - [베리시 X 헬로키티 팝업](https://pop-up-seoul.vercel.app/e/verish-hello-kitty.html): 팝업, 베리시 성수 플래그십 스토어 서연무장, 12월 1일(화) ~ 12월 31일(목), 입장료 안내 없음
 - [샤넬 홀리데이 팝업](https://pop-up-seoul.vercel.app/e/chanel-holiday.html): 팝업, 성수이로7가길 9, 11월 21일(토) ~ 12월 31일(목), 무료 입장
 - [롱테이크 X 올리브영 뷰티 맨션](https://pop-up-seoul.vercel.app/e/longtake-beauty-mansion.html): 팝업, 올리브영 뷰티 맨션, 10월 1일(목) ~ 12월 31일(목), 무료 입장
