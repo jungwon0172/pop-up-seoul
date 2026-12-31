@@ -15,16 +15,6 @@
 - [소개와 확인 원칙](https://pop-up-seoul.vercel.app/about.html)
 
 ## 지금 볼 수 있는 일정
-- [베리시 X 헬로키티 팝업](https://pop-up-seoul.vercel.app/e/verish-hello-kitty.html): 팝업, 베리시 성수 플래그십 스토어 서연무장, 12월 1일(화) ~ 12월 31일(목), 입장료 안내 없음
-- [샤넬 홀리데이 팝업](https://pop-up-seoul.vercel.app/e/chanel-holiday.html): 팝업, 성수이로7가길 9, 11월 21일(토) ~ 12월 31일(목), 무료 입장
-- [롱테이크 X 올리브영 뷰티 맨션](https://pop-up-seoul.vercel.app/e/longtake-beauty-mansion.html): 팝업, 올리브영 뷰티 맨션, 10월 1일(목) ~ 12월 31일(목), 무료 입장
-- [토리든 팝업](https://pop-up-seoul.vercel.app/e/torriden-popup.html): 팝업, 토리든 커넥트 성수, 7월 15일(수) ~ 12월 31일(목), 요금 안내 없음
-- [플레이인더박스 성수 팝업](https://pop-up-seoul.vercel.app/e/playintherbox-seongsu.html): 팝업, 연무장길 27, 9월 11일(금) ~ 12월 31일(목), 입장료 안내 없음
-- [원피스 무기와라스토어](https://pop-up-seoul.vercel.app/e/onepiece-mugiwara-store.html): 팝업, 롯데월드 지하 1층 로티로리광장, 7월 30일(목) ~ 12월 31일(목), 무료 입장
-- [신세계 본점 홀리데이 마켓](https://pop-up-seoul.vercel.app/e/shinsegae-main-holiday-market.html): 축제, 신세계백화점 본점, 11월 24일(화) ~ 12월 31일(목), 구경 무료, 상품 유료
-- [서울라이트 DDP 2026 겨울](https://pop-up-seoul.vercel.app/e/seoul-light-ddp.html): 축제, 동대문디자인플라자(DDP) 외벽과 주변, 12월 17일(목) ~ 12월 31일(목), 무료
-- [프라다 뷰티 연말 우체국](https://pop-up-seoul.vercel.app/e/prada-beauty-post.html): 팝업, 롯데백화점 본점 지하 1층, 12월 1일(화) ~ 12월 31일(목), 요금 안내 없음
-- [더현대 서울 크리스마스 빌리지](https://pop-up-seoul.vercel.app/e/thehyundai-christmas-village.html): 축제, 더현대 서울 5층, 11월 10일(화) ~ 12월 31일(목), 무료
 - [롯데타운 크리스마스 마켓](https://pop-up-seoul.vercel.app/e/lottetown-christmas-market.html): 축제, 롯데월드타워 월드파크 잔디광장, 11월 19일(목) ~ 1월 3일(일), 일반 입장 무료, 패스트패스 15,000원
 - [TOP TOY 팝업](https://pop-up-seoul.vercel.app/e/top-toy-popup.html): 팝업, 롯데월드몰, 12월 18일(금) ~ 1월 3일(일), 입장료 안내 없음
 - [봉주르, 장자크 상페: 세상을 그린 시선](https://pop-up-seoul.vercel.app/e/bonjour-sempe.html): 전시, 마이아트뮤지엄 원그로브점, 9월 10일(목) ~ 1월 3일(일), 성인 20,000원, 청소년 16,000원, 어린이 12,000원
